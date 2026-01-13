@@ -15,5 +15,3 @@ Bu proje, kullanıcıların hafıza ve dikkat yeteneklerini geliştirmelerine ya
 Projede temel algoritmalar ve kontrol yapıları kullanılarak oyun mantığı oluşturulmuştur.  
 Kartlar rastgele yerleştirilmiş, eşleştirme kontrolleri yapılmış ve skor sistemi eklenmiştir.
 
-## Not
-Bu proje eğitim amaçlı geliştirilmiştir.
